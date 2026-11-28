@@ -2,22 +2,20 @@
 
 const productos = {
   p1: {
-    precioMP: 184900, 
-    precioTransfer: 144900, 
+    precioMP: 179900, 
+    precioTransfer: 159900, 
     linkMP: "https://mpago.la/33tQ7Ns" 
   },
   p2: {
-    precioMP: 224900,
-    precioTransfer: 179900,
+    precioMP: 219900,
+    precioTransfer: 199900,
     linkMP: "https://mpago.la/1jdUSvy"
   },
   p3: {
-    precioMP: 144900,
-    precioTransfer: 114900,
+    precioMP: 154900,
+    precioTransfer: 139900,
     linkMP: "https://mpago.la/2kqVQ3f"
   }
-  // Para agregar un nuevo producto, solo sumá una nueva entrada:
-  // p4: { precioMP: 0, precioTransfer: 0, linkMP: "..." }
 };
 
 function formatearPrecio(num) {
