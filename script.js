@@ -2,17 +2,17 @@
 
 const productos = {
   p1: {
-    precioMP: 179900, 
+    precioMP: 184900, 
     precioTransfer: 159900, 
     linkMP: "https://mpago.la/33tQ7Ns" 
   },
   p2: {
-    precioMP: 219900,
+    precioMP: 229900,
     precioTransfer: 199900,
     linkMP: "https://mpago.la/1jdUSvy"
   },
   p3: {
-    precioMP: 154900,
+    precioMP: 164900,
     precioTransfer: 139900,
     linkMP: "https://mpago.la/2kqVQ3f"
   }
