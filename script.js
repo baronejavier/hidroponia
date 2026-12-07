@@ -1,5 +1,9 @@
 'use strict';
 
+document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+});
+
 const productos = {
   p1: {
     precioMP: 184900, 
