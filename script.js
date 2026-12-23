@@ -6,18 +6,18 @@ document.addEventListener('contextmenu', (e) => {
 
 const productos = {
   p1: {
-    precioMP: 184990, 
-    precioTransfer: 159990, 
+    precioMP: 179990, 
+    precioTransfer: 154990, 
     linkMP: "https://mpago.la/33tQ7Ns" 
   },
   p2: {
-    precioMP: 239990,
-    precioTransfer: 204990,
+    precioMP: 224990,
+    precioTransfer: 194990,
     linkMP: "https://mpago.la/1jdUSvy"
   },
   p3: {
-    precioMP: 164990,
-    precioTransfer: 139990,
+    precioMP: 149990,
+    precioTransfer: 129990,
     linkMP: "https://mpago.la/2kqVQ3f"
   }
 };
