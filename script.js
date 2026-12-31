@@ -6,18 +6,18 @@ document.addEventListener('contextmenu', (e) => {
 
 const productos = {
   p1: {
-    precioMP: 199990, 
-    precioTransfer: 159990, 
+    precioMP: 154990, 
+    precioTransfer: 139990, 
     linkMP: "https://www.mercadolibre.com.ar/sistema-hidroponico-vertical-de-12-plantas-jyj-hidroponia/up/MLAU6534712238" 
   },
   p2: {
-    precioMP: 259990,
-    precioTransfer: 204990,
+    precioMP: 194990,
+    precioTransfer: 174990,
     linkMP: "https://www.mercadolibre.com.ar/torre-hidroponica-vertical-de-24-plantas-jyj-hidroponia/p/MLA2144144210?pdp_filters=item_id%3AMLA4387836818"
   },
   p3: {
-    precioMP: 174990,
-    precioTransfer: 139990,
+    precioMP: 124990,
+    precioTransfer: 109990,
     linkMP: "https://www.mercadolibre.com.ar/torre-hidroponica-vertical-de-24-plantas-jyj-hidroponia/p/MLA2144144210?pdp_filters=item_id%3AMLA4387761118"
   }
 };
